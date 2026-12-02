@@ -1,46 +1,61 @@
-# Motivation Meme Page
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+# Motivation Poster — Editorial CSS Typography Study
 
-**[ Play Live / Demo](https://motivation-meme-page.vercel.app/)**
+**Minimalist Full-Dark Poster Layout Built with Semantic HTML5 & CSS Box Model**
 
-## Preview
+<p align="center">
+[![Live](https://img.shields.io/badge/Live-motivation--meme--page.coldempire.de-f59e0b?style=flat-square&logo=vercel)](https://motivation-meme-page.coldempire.de) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+</p>
 
-![Preview](./assets/ss.png)
+<p align="center"><a href="https://motivation-meme-page.coldempire.de"><strong>🚀 Launch Live Deployment → motivation-meme-page.coldempire.de</strong></a></p>
 
-A single-page CSS layout exercise featuring a centered content column with an image, a bold uppercase heading, and a styled subtitle. The page uses a classic serif font and demonstrates fundamental CSS centering and text transformation techniques.
+</div>
+
+---
 
 ## Overview
 
-The page displays a character image, an uppercase heading ("THAT SPECIAL MOMENT"), and a humorous subtitle. All visual formatting — centering, font styling, image sizing, and text transformation — is applied exclusively through CSS with no inline styles.
+A clean CSS box-model and serif typography study pairing a centered framed image centerpiece with bold uppercase poster lettering.
+
+## Key Highlights
+
+- **Clean Box-Model Precision**: Balanced border framing, margin centering, and Google Fonts serif display hierarchy.
+- **Reference Verified**: Implemented cleanly against `goal.png` and deployed on `motivation-meme-page.coldempire.de`.
 
 ## Tech Stack
 
-| Technology | Role |
-|---|---|
-| HTML5 | Basic page structure |
-| CSS3 | Layout, typography, and text transformation |
-| Google Fonts (Libre Baskerville) | Serif typography |
+| Layer | Technologies |
+| :--- | :--- |
+| **Core** | HTML5 & Custom CSS3 (`style.css`) |
+| **Deployment** | Vercel (`motivation-meme-page.coldempire.de`) |
 
-## Project Structure
+## Repository Structure
 
-```
+```text
 motivation-meme-page/
-├── index.html             — Page markup
-├── style.css              — All styles
-└── assets/images/         — Character image
+├── README.md
+├── assets/
+├── goal.png
+├── index.html
+├── project_overview.md
+├── solution/
+└── style.css
 ```
 
-## Getting Started
+## Quick Start
 
-Open `index.html` in any browser. An internet connection is needed to load the Google Font; the page falls back to a system serif otherwise.
+```bash
+git clone https://github.com/SAPTARSHI-coder/motivation-meme-page.git
+cd motivation-meme-page
+open index.html
+```
 
-## Key Concepts
+---
 
-- Horizontal centering of a block element using `width` and `margin`
-- `text-align: center` for inline content alignment
-- `text-transform: uppercase` to apply case transformation via CSS
-- Image width set as a percentage of its containing block
-- Google Fonts integration
+<div align="center">
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
+</div>
